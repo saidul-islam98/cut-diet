@@ -1,0 +1,816 @@
+{
+  "meta": {
+    "title": "7-Day High-Protein, High-Fibre Cutting Diet Plan",
+    "subtitle": "Bangladeshi-friendly meal plan for a 30-year-old male in Toronto | Goal: fat loss with fullness",
+    "sourceFile": "7_day_cut_diet_plan_bangladeshi_toronto.pdf",
+    "creationDate": "April 24, 2026"
+  },
+  "importantNote": [
+    "This is a practical nutrition plan, not medical advice. If you have diabetes, kidney disease, high blood pressure, stomach issues, or take medication, confirm the plan with a physician or registered dietitian.",
+    "Your goal of 83 kg to 70 kg in 3-4 months is aggressive. A sustainable pace is about 0.5-1.0 kg per week. If strength, sleep, mood, or hunger worsen, increase calories slightly.",
+    "The plan aims for roughly 1,700-1,900 kcal/day, 75-100 g protein/day, and 25-35+ g fibre/day. You asked for 70-80 g protein; consider 70-80 g the minimum, with gym days slightly higher to protect muscle."
+  ],
+  "howToUse": [
+    "Follow the 3-meal version when hunger is high. If you prefer 2 meals, combine Meal 1 and Meal 2 into a larger brunch and keep Meal 3 as dinner.",
+    "Keep rice/roti measured. Most fat-loss stalls happen when rice, oil, snacks, and drinks creep upward.",
+    "Cook with 1 tsp oil per meal when possible. Use non-stick pans, air fryer, grilling, boiling, and stewing.",
+    "Drink 2.5-3.5 L water/day. Add black coffee or unsweetened tea if desired. Avoid sugary drinks and regular juice.",
+    "For fullness: start meals with salad/vegetables/dal soup, eat slowly, and keep protein in every meal.",
+    "Weekly weigh-in: weigh 3 mornings/week after bathroom and average the number. Adjust after 2 weeks, not after one day."
+  ],
+  "weeklyOverview": [
+    {
+      "dayNumber": 1,
+      "meal1": "Greek yogurt oats + eggs",
+      "meal2": "Chicken bhuna rice bowl",
+      "meal3": "Masoor dal + egg bhurji + vegetables",
+      "dailyTarget": "1,750-1,850 kcal; 85-95 g protein; 30+ g fibre"
+    },
+    {
+      "dayNumber": 2,
+      "meal1": "Besan-egg chilla + cucumber raita",
+      "meal2": "Tuna-chickpea salad wrap/bowl",
+      "meal3": "Salmon or white fish jhol + rice + vegetables",
+      "dailyTarget": "1,700-1,850 kcal; 80-95 g protein; 28+ g fibre"
+    },
+    {
+      "dayNumber": 3,
+      "meal1": "Moong dal khichuri with egg",
+      "meal2": "Chicken tikka salad bowl",
+      "meal3": "Beef/chicken keema with cauliflower + roti",
+      "dailyTarget": "1,750-1,900 kcal; 90-105 g protein; 28+ g fibre"
+    },
+    {
+      "dayNumber": 4,
+      "meal1": "Protein smoothie + toast",
+      "meal2": "Shrimp bhuna bowl",
+      "meal3": "Chana dal with chicken kebab patties",
+      "dailyTarget": "1,700-1,850 kcal; 85-100 g protein; 30+ g fibre"
+    },
+    {
+      "dayNumber": 5,
+      "meal1": "Egg-white veggie omelette + oats",
+      "meal2": "Turkey/chicken keema lettuce rice bowl",
+      "meal3": "Rui/tilapia curry + dal + salad",
+      "dailyTarget": "1,750-1,900 kcal; 85-100 g protein; 28+ g fibre"
+    },
+    {
+      "dayNumber": 6,
+      "meal1": "Cottage cheese/Greek yogurt fruit bowl",
+      "meal2": "Chicken biryani-style cut bowl",
+      "meal3": "Lentil soup + grilled chicken + vegetables",
+      "dailyTarget": "1,750-1,900 kcal; 90-105 g protein; 30+ g fibre"
+    },
+    {
+      "dayNumber": 7,
+      "meal1": "Masala scrambled eggs + roti",
+      "meal2": "Rajma-chicken bowl",
+      "meal3": "Light chicken haleem-style bowl",
+      "dailyTarget": "1,750-1,900 kcal; 85-100 g protein; 30+ g fibre"
+    }
+  ],
+  "plateRule": [
+    "1/2 plate: vegetables or salad (shak, lau, cabbage, cauliflower, beans, cucumber, tomato, lettuce).",
+    "1/4 plate: protein (chicken, fish, egg, shrimp, dal, beans, Greek yogurt).",
+    "1/4 plate: starch (rice, roti, oats, potato). During the cut: 1/2-3/4 cup cooked rice or 1 small roti is the usual serving.",
+    "Oil: 1 tsp per person per cooked meal. Avoid deep-fried snacks, heavy bhorta with excess oil, sugary tea, and large biryani portions during the cut."
+  ],
+  "days": [
+    {
+      "dayNumber": 1,
+      "dailyTarget": "1,750-1,850 kcal; 85-95 g protein; 30+ g fibre",
+      "meals": [
+        {
+          "mealLabel": "Meal 1",
+          "title": "Greek Yogurt Oats Bowl + Boiled Eggs",
+          "portion": "1 bowl + 2 boiled eggs",
+          "approxNutrition": {
+            "calories": "Approx: 520 kcal",
+            "protein": "37 g protein",
+            "fibre": "10 g fibre"
+          },
+          "ingredients": [
+            "0% or 2% Greek yogurt - 200 g",
+            "Rolled oats - 40 g",
+            "Chia seeds - 1 tbsp",
+            "Blueberries or strawberries - 1 cup",
+            "Cinnamon - 1/2 tsp",
+            "Boiled eggs - 2",
+            "Optional: 1 tsp honey if needed"
+          ],
+          "steps": [
+            "Boil the eggs for 9-10 minutes, then cool under running water and peel.",
+            "In a bowl, mix Greek yogurt, oats, chia seeds, cinnamon, and berries.",
+            "Let the bowl sit for 5-10 minutes so the oats soften. For meal prep, refrigerate overnight.",
+            "Eat with the boiled eggs on the side. Drink water or unsweetened tea."
+          ],
+          "notes": "This is high-volume and filling. For lower calories, use 1 whole egg + 2 egg whites.",
+          "tags": ["yogurt-cottage-cheese", "eggs"]
+        },
+        {
+          "mealLabel": "Meal 2",
+          "title": "Chicken Bhuna Rice Bowl",
+          "portion": "150 g cooked chicken + 3/4 cup cooked brown/basmati rice + salad",
+          "approxNutrition": {
+            "calories": "Approx: 620 kcal",
+            "protein": "43 g protein",
+            "fibre": "8 g fibre"
+          },
+          "ingredients": [
+            "Chicken breast or boneless thigh - 180 g raw",
+            "Cooked brown rice or basmati rice - 3/4 cup",
+            "Onion - 1/2 medium, sliced",
+            "Tomato - 1 medium, chopped",
+            "Garlic paste - 1 tsp",
+            "Ginger paste - 1 tsp",
+            "Turmeric - 1/4 tsp",
+            "Cumin powder - 1/2 tsp",
+            "Coriander powder - 1/2 tsp",
+            "Chili powder - to taste",
+            "Oil - 1 tsp",
+            "Mixed salad: cucumber, lettuce, tomato, carrot - 2 cups",
+            "Lemon juice, salt, black pepper"
+          ],
+          "steps": [
+            "Cut chicken into bite-sized pieces and pat dry.",
+            "Heat 1 tsp oil in a non-stick pan. Add onion and cook 3-4 minutes until lightly browned.",
+            "Add garlic, ginger, turmeric, cumin, coriander, chili, and a splash of water. Stir for 30 seconds.",
+            "Add tomato and cook 3-4 minutes until soft.",
+            "Add chicken, salt lightly, and cook 8-10 minutes, stirring often, until fully cooked.",
+            "Serve over rice with a large salad. Squeeze lemon over the salad instead of using creamy dressing."
+          ],
+          "notes": "Use a food scale for rice during the cut; rice portions can silently increase calories.",
+          "tags": ["chicken"]
+        },
+        {
+          "mealLabel": "Meal 3",
+          "title": "Masoor Dal + Egg Bhurji + Sauteed Vegetables",
+          "portion": "1.5 cups dal + 1 egg/2 whites bhurji + vegetables",
+          "approxNutrition": {
+            "calories": "Approx: 610 kcal",
+            "protein": "27 g protein",
+            "fibre": "14 g fibre"
+          },
+          "ingredients": [
+            "Red lentils/masoor dal - 1/2 cup dry",
+            "Water - 2 cups",
+            "Onion - 1/2 small",
+            "Garlic - 1 clove",
+            "Turmeric - 1/4 tsp",
+            "Cumin - 1/4 tsp",
+            "Spinach or mixed vegetables - 2 cups",
+            "Egg - 1 whole + 2 egg whites",
+            "Oil - 1 tsp total",
+            "Green chili, cilantro, lemon"
+          ],
+          "steps": [
+            "Rinse dal until the water runs mostly clear.",
+            "Boil dal with water, turmeric, garlic, and a pinch of salt for 15-18 minutes until soft.",
+            "In a small pan, heat 1/2 tsp oil, add onion and cumin, then pour the tempering into the dal.",
+            "For bhurji, heat 1/2 tsp oil, add chopped onion/chili, then add egg and egg whites. Stir until set.",
+            "Saute spinach or mixed vegetables in the same pan with a splash of water.",
+            "Serve dal, bhurji, and vegetables together. Add lemon and cilantro before eating."
+          ],
+          "notes": "Very filling dinner. If still hungry, add cucumber or lettuce salad, not extra rice.",
+          "tags": ["lentils-beans", "eggs"]
+        }
+      ]
+    },
+    {
+      "dayNumber": 2,
+      "dailyTarget": "1,700-1,850 kcal; 80-95 g protein; 28+ g fibre",
+      "meals": [
+        {
+          "mealLabel": "Meal 1",
+          "title": "Besan-Egg Chilla + Cucumber Raita",
+          "portion": "2 medium chillas + 1/2 cup raita",
+          "approxNutrition": {
+            "calories": "Approx: 500 kcal",
+            "protein": "32 g protein",
+            "fibre": "8 g fibre"
+          },
+          "ingredients": [
+            "Besan/chickpea flour - 1/2 cup",
+            "Egg - 1 whole + 2 egg whites",
+            "Spinach - 1 cup chopped",
+            "Onion - 1/4 cup chopped",
+            "Green chili - optional",
+            "Cumin - 1/2 tsp",
+            "0% Greek yogurt - 1/2 cup",
+            "Cucumber - 1/2 cup grated",
+            "Oil spray or 1 tsp oil",
+            "Salt, pepper, lemon"
+          ],
+          "steps": [
+            "Mix besan with egg, egg whites, spinach, onion, chili, cumin, salt, and enough water to make a pancake-like batter.",
+            "Heat a non-stick pan and lightly oil it.",
+            "Pour half the batter and spread into a thin chilla. Cook 2-3 minutes per side.",
+            "Repeat for the second chilla.",
+            "Mix yogurt with grated cucumber, salt, pepper, and lemon to make raita.",
+            "Serve chillas hot with raita."
+          ],
+          "notes": "Besan adds fibre and helps fullness more than plain paratha.",
+          "tags": ["eggs", "yogurt-cottage-cheese", "lentils-beans"]
+        },
+        {
+          "mealLabel": "Meal 2",
+          "title": "Tuna-Chickpea Salad Wrap or Bowl",
+          "portion": "1 large wrap or bowl",
+          "approxNutrition": {
+            "calories": "Approx: 570 kcal",
+            "protein": "39 g protein",
+            "fibre": "13 g fibre"
+          },
+          "ingredients": [
+            "Canned tuna in water - 1 can, drained",
+            "Chickpeas - 1/2 cup cooked or canned, rinsed",
+            "Whole wheat tortilla - 1 large OR 1/2 cup cooked rice",
+            "Greek yogurt - 2 tbsp",
+            "Mustard or lemon juice - 1 tsp",
+            "Cucumber, tomato, lettuce, onion - 2 cups",
+            "Black pepper, chili flakes, cilantro"
+          ],
+          "steps": [
+            "Drain tuna and chickpeas well.",
+            "In a bowl, mix tuna with Greek yogurt, mustard/lemon, black pepper, chili flakes, and cilantro.",
+            "Add chickpeas and chopped vegetables. Mix gently.",
+            "Use as a wrap filling or serve over 1/2 cup cooked rice.",
+            "Add extra lettuce/cucumber on the side to increase fullness."
+          ],
+          "notes": "Choose low-sodium tuna if possible; rinse canned chickpeas to reduce sodium.",
+          "tags": ["fish", "lentils-beans", "yogurt-cottage-cheese"]
+        },
+        {
+          "mealLabel": "Meal 3",
+          "title": "Fish Jhol + Rice + Lau/Shak Vegetables",
+          "portion": "150 g fish + 2/3 cup rice + vegetables",
+          "approxNutrition": {
+            "calories": "Approx: 640 kcal",
+            "protein": "32 g protein",
+            "fibre": "9 g fibre"
+          },
+          "ingredients": [
+            "Salmon, tilapia, cod, or rui - 170 g raw",
+            "Cooked rice - 2/3 cup",
+            "Bottle gourd/lau, spinach, cauliflower, or beans - 2 cups",
+            "Onion - 1/2 small",
+            "Tomato - 1",
+            "Garlic paste - 1 tsp",
+            "Turmeric - 1/2 tsp",
+            "Cumin powder - 1/2 tsp",
+            "Mustard oil or olive oil - 1 tsp",
+            "Green chili, cilantro"
+          ],
+          "steps": [
+            "Rub fish with turmeric, a little salt, and chili; rest for 5 minutes.",
+            "Heat oil in a pan and lightly sear fish 1-2 minutes per side. Remove.",
+            "In the same pan, add onion, garlic, tomato, cumin, and a splash of water. Cook until tomato softens.",
+            "Add vegetables and 1 cup water. Simmer 7-10 minutes.",
+            "Add fish back and simmer 5-7 minutes until cooked through.",
+            "Serve with measured rice and extra broth/vegetables."
+          ],
+          "notes": "For salmon, calories are higher but omega-3 fats are beneficial; keep oil to 1 tsp.",
+          "tags": ["fish"]
+        }
+      ]
+    },
+    {
+      "dayNumber": 3,
+      "dailyTarget": "1,750-1,900 kcal; 90-105 g protein; 28+ g fibre",
+      "meals": [
+        {
+          "mealLabel": "Meal 1",
+          "title": "Moong Dal Khichuri with Egg",
+          "portion": "1.5 bowls khichuri + 1 boiled egg",
+          "approxNutrition": {
+            "calories": "Approx: 540 kcal",
+            "protein": "28 g protein",
+            "fibre": "10 g fibre"
+          },
+          "ingredients": [
+            "Moong dal - 1/3 cup dry",
+            "Rice - 1/4 cup dry",
+            "Mixed vegetables - 1.5 cups",
+            "Egg - 1 whole + optional 1 extra white",
+            "Ginger - 1 tsp",
+            "Turmeric - 1/4 tsp",
+            "Cumin - 1/2 tsp",
+            "Oil - 1 tsp",
+            "Bay leaf - optional"
+          ],
+          "steps": [
+            "Dry roast moong dal for 2-3 minutes until fragrant, then rinse.",
+            "Add dal, rice, vegetables, ginger, turmeric, cumin, bay leaf, and 2.5 cups water to a pot.",
+            "Simmer 20-25 minutes until soft and porridge-like. Add water if needed.",
+            "Boil egg separately for 9-10 minutes.",
+            "Serve khichuri in a bowl with egg on top and cucumber on the side."
+          ],
+          "notes": "Use more dal and vegetables than rice to keep it cut-friendly.",
+          "tags": ["lentils-beans", "eggs"]
+        },
+        {
+          "mealLabel": "Meal 2",
+          "title": "Chicken Tikka Salad Bowl",
+          "portion": "150 g chicken + large salad + small carb",
+          "approxNutrition": {
+            "calories": "Approx: 600 kcal",
+            "protein": "45 g protein",
+            "fibre": "9 g fibre"
+          },
+          "ingredients": [
+            "Chicken breast/thigh - 180 g raw",
+            "Greek yogurt - 2 tbsp",
+            "Tikka masala or mix: cumin, coriander, paprika, garlic, ginger",
+            "Cooked rice or quinoa - 1/2 cup",
+            "Lettuce/cabbage/cucumber/tomato/carrot - 3 cups",
+            "Lemon juice - 1 tbsp",
+            "Oil - 1 tsp"
+          ],
+          "steps": [
+            "Mix yogurt, spices, garlic, ginger, lemon, and salt lightly.",
+            "Coat chicken and marinate for 15 minutes or overnight.",
+            "Cook in air fryer at 390 F for 12-15 minutes, or pan-cook 6-8 minutes per side until done.",
+            "Slice chicken after resting 3 minutes.",
+            "Build a bowl with salad, 1/2 cup rice/quinoa, and chicken.",
+            "Use lemon, black pepper, and yogurt as dressing."
+          ],
+          "notes": "Good gym-day lunch; add more salad rather than more rice if hungry.",
+          "tags": ["chicken", "yogurt-cottage-cheese"]
+        },
+        {
+          "mealLabel": "Meal 3",
+          "title": "Lean Keema with Cauliflower + Roti",
+          "portion": "1 cup keema + 1 small roti + salad",
+          "approxNutrition": {
+            "calories": "Approx: 650 kcal",
+            "protein": "36 g protein",
+            "fibre": "9 g fibre"
+          },
+          "ingredients": [
+            "Extra-lean ground beef, chicken, or turkey - 150 g raw",
+            "Cauliflower rice or chopped cauliflower - 2 cups",
+            "Whole wheat roti - 1 small",
+            "Peas - 1/3 cup",
+            "Onion - 1/2",
+            "Tomato - 1",
+            "Garlic/ginger - 1 tsp each",
+            "Garam masala - 1/2 tsp",
+            "Cumin/coriander - 1/2 tsp each",
+            "Oil - 1 tsp"
+          ],
+          "steps": [
+            "Heat oil and cook onion until soft.",
+            "Add garlic, ginger, cumin, coriander, garam masala, and tomato. Cook into a thick masala.",
+            "Add lean meat and break it up with a spoon. Cook until no pink remains.",
+            "Add peas and cauliflower. Cover 5-7 minutes until tender.",
+            "Adjust salt and chili. Finish with cilantro.",
+            "Serve with 1 small roti and a large cucumber salad."
+          ],
+          "notes": "Choose extra-lean meat and drain visible fat if needed.",
+          "tags": ["beef-turkey", "chicken"]
+        }
+      ]
+    },
+    {
+      "dayNumber": 4,
+      "dailyTarget": "1,700-1,850 kcal; 85-100 g protein; 30+ g fibre",
+      "meals": [
+        {
+          "mealLabel": "Meal 1",
+          "title": "Protein Smoothie + Whole-Grain Toast",
+          "portion": "1 large smoothie + 1 toast",
+          "approxNutrition": {
+            "calories": "Approx: 500 kcal",
+            "protein": "35 g protein",
+            "fibre": "10 g fibre"
+          },
+          "ingredients": [
+            "Protein powder - 1 scoop OR Greek yogurt 250 g",
+            "Milk or unsweetened soy milk - 1 cup",
+            "Banana - 1 small",
+            "Frozen berries - 1 cup",
+            "Ground flax or chia - 1 tbsp",
+            "Spinach - 1 handful",
+            "Whole-grain toast - 1 slice",
+            "Peanut butter - 1 tsp"
+          ],
+          "steps": [
+            "Add milk, protein powder or Greek yogurt, banana, berries, flax/chia, and spinach to a blender.",
+            "Blend 30-60 seconds until smooth.",
+            "Toast bread and spread 1 tsp peanut butter.",
+            "Drink slowly and eat the toast on the side."
+          ],
+          "notes": "If using Greek yogurt instead of protein powder, protein may be slightly lower but still solid.",
+          "tags": ["yogurt-cottage-cheese"]
+        },
+        {
+          "mealLabel": "Meal 2",
+          "title": "Shrimp Bhuna Bowl",
+          "portion": "180 g shrimp + 3/4 cup rice + vegetables",
+          "approxNutrition": {
+            "calories": "Approx: 610 kcal",
+            "protein": "42 g protein",
+            "fibre": "8 g fibre"
+          },
+          "ingredients": [
+            "Shrimp - 200 g raw or thawed",
+            "Cooked rice - 3/4 cup",
+            "Bell pepper, beans, zucchini, spinach - 2 cups",
+            "Onion - 1/2",
+            "Tomato - 1",
+            "Garlic/ginger - 1 tsp each",
+            "Turmeric - 1/4 tsp",
+            "Cumin/coriander - 1/2 tsp each",
+            "Oil - 1 tsp",
+            "Lemon, cilantro"
+          ],
+          "steps": [
+            "Thaw shrimp and pat dry.",
+            "Heat oil, cook onion 3 minutes, then add garlic, ginger, spices, and tomato.",
+            "Cook until tomato breaks down into masala.",
+            "Add vegetables and cook 4-5 minutes.",
+            "Add shrimp and cook 3-5 minutes until pink and firm. Do not overcook.",
+            "Serve with measured rice, lemon, and cilantro."
+          ],
+          "notes": "Shrimp is lean and high protein, useful during cutting.",
+          "tags": ["shrimp"]
+        },
+        {
+          "mealLabel": "Meal 3",
+          "title": "Chana Dal + Chicken Kebab Patties",
+          "portion": "1 cup dal + 2 patties + salad",
+          "approxNutrition": {
+            "calories": "Approx: 650 kcal",
+            "protein": "38 g protein",
+            "fibre": "14 g fibre"
+          },
+          "ingredients": [
+            "Chana dal - 1/2 cup dry",
+            "Ground chicken/turkey - 150 g raw",
+            "Onion - 1/4 cup finely chopped",
+            "Garlic/ginger - 1 tsp each",
+            "Cumin, coriander, garam masala - 1/2 tsp each",
+            "Egg white - 1",
+            "Cucumber/tomato salad - 2 cups",
+            "Oil - 1 tsp"
+          ],
+          "steps": [
+            "Soak chana dal 30 minutes if possible, then boil with water and turmeric until soft but not mushy, about 25-30 minutes.",
+            "Mix ground chicken, onion, garlic, ginger, spices, egg white, and salt.",
+            "Shape into 2-3 small patties.",
+            "Pan-cook patties with 1 tsp oil total, 4-5 minutes per side until fully cooked.",
+            "Serve patties with dal and salad.",
+            "Add lemon and green chili for flavour without many calories."
+          ],
+          "notes": "Make extra patties for tomorrow; they reheat well.",
+          "tags": ["lentils-beans", "chicken", "beef-turkey"]
+        }
+      ]
+    },
+    {
+      "dayNumber": 5,
+      "dailyTarget": "1,750-1,900 kcal; 85-100 g protein; 28+ g fibre",
+      "meals": [
+        {
+          "mealLabel": "Meal 1",
+          "title": "Veggie Omelette + Savoury Oats",
+          "portion": "1 omelette + 1 small oats bowl",
+          "approxNutrition": {
+            "calories": "Approx: 520 kcal",
+            "protein": "35 g protein",
+            "fibre": "9 g fibre"
+          },
+          "ingredients": [
+            "Eggs - 1 whole + 3 egg whites",
+            "Spinach, onion, tomato, mushroom - 1.5 cups",
+            "Oats - 35 g",
+            "Milk or water - 1 cup",
+            "Cumin, black pepper, chili flakes",
+            "Oil spray or 1 tsp oil"
+          ],
+          "steps": [
+            "Cook oats with milk/water, cumin, black pepper, and a pinch of salt until thick.",
+            "In a non-stick pan, heat oil and saute vegetables 2-3 minutes.",
+            "Beat egg and egg whites, pour over vegetables, and cook until set.",
+            "Fold omelette and serve with savoury oats.",
+            "Add cucumber slices if you want more volume."
+          ],
+          "notes": "Savoury oats work well with South Asian spices and are more filling than sugary cereal.",
+          "tags": ["eggs"]
+        },
+        {
+          "mealLabel": "Meal 2",
+          "title": "Turkey/Chicken Keema Lettuce Rice Bowl",
+          "portion": "1 bowl",
+          "approxNutrition": {
+            "calories": "Approx: 620 kcal",
+            "protein": "42 g protein",
+            "fibre": "9 g fibre"
+          },
+          "ingredients": [
+            "Ground turkey/chicken - 170 g raw",
+            "Cooked rice - 2/3 cup",
+            "Lettuce or cabbage - 2 cups shredded",
+            "Carrot/cucumber - 1 cup",
+            "Onion - 1/2",
+            "Tomato paste or tomato - 1 tbsp/1 tomato",
+            "Garlic/ginger - 1 tsp each",
+            "Cumin/coriander/chili - 1/2 tsp each",
+            "Oil - 1 tsp",
+            "Greek yogurt - 2 tbsp for topping"
+          ],
+          "steps": [
+            "Cook onion in oil until soft.",
+            "Add garlic, ginger, spices, and tomato. Stir until fragrant.",
+            "Add ground turkey/chicken and cook until browned and fully cooked.",
+            "Place lettuce/cabbage in a bowl, add rice, keema, carrot, and cucumber.",
+            "Top with Greek yogurt, lemon, and cilantro.",
+            "Mix before eating for a high-volume bowl."
+          ],
+          "notes": "This gives the feeling of a big meal while keeping rice controlled.",
+          "tags": ["beef-turkey", "chicken", "yogurt-cottage-cheese"]
+        },
+        {
+          "mealLabel": "Meal 3",
+          "title": "Fish Curry + Dal + Salad",
+          "portion": "150 g fish + 3/4 cup dal + salad",
+          "approxNutrition": {
+            "calories": "Approx: 650 kcal",
+            "protein": "34 g protein",
+            "fibre": "12 g fibre"
+          },
+          "ingredients": [
+            "Tilapia/rui/cod - 170 g raw",
+            "Cooked lentil dal - 3/4 cup",
+            "Cooked rice - 1/2 cup if needed",
+            "Mixed salad - 2 cups",
+            "Onion/tomato/garlic - for curry",
+            "Turmeric, cumin, coriander, chili",
+            "Oil - 1 tsp"
+          ],
+          "steps": [
+            "Season fish with turmeric, chili, and a little salt.",
+            "Make a quick masala with 1 tsp oil, onion, garlic, tomato, and spices.",
+            "Add 3/4 cup water and simmer.",
+            "Add fish and cook 6-8 minutes until flaky.",
+            "Warm pre-cooked dal separately.",
+            "Serve fish curry with dal, salad, and optional 1/2 cup rice."
+          ],
+          "notes": "If dinner is late, skip rice and increase salad/vegetables.",
+          "tags": ["fish", "lentils-beans"]
+        }
+      ]
+    },
+    {
+      "dayNumber": 6,
+      "dailyTarget": "1,750-1,900 kcal; 90-105 g protein; 30+ g fibre",
+      "meals": [
+        {
+          "mealLabel": "Meal 1",
+          "title": "Cottage Cheese or Greek Yogurt Fruit Bowl",
+          "portion": "1 large bowl",
+          "approxNutrition": {
+            "calories": "Approx: 510 kcal",
+            "protein": "38 g protein",
+            "fibre": "10 g fibre"
+          },
+          "ingredients": [
+            "Low-fat cottage cheese - 250 g OR Greek yogurt - 250 g",
+            "Apple - 1 small, chopped",
+            "Berries - 1/2 cup",
+            "Chia or ground flax - 1 tbsp",
+            "Almonds - 10 pieces",
+            "Cinnamon - 1/2 tsp"
+          ],
+          "steps": [
+            "Add cottage cheese or Greek yogurt to a bowl.",
+            "Chop apple and add berries.",
+            "Sprinkle chia/flax, almonds, and cinnamon.",
+            "Mix and let sit for 5 minutes.",
+            "Eat slowly; the protein and fibre should keep you full."
+          ],
+          "notes": "Cottage cheese is easy to find in Toronto and works well as a high-protein breakfast.",
+          "tags": ["yogurt-cottage-cheese"]
+        },
+        {
+          "mealLabel": "Meal 2",
+          "title": "Chicken Biryani-Style Cut Bowl",
+          "portion": "1 bowl",
+          "approxNutrition": {
+            "calories": "Approx: 670 kcal",
+            "protein": "45 g protein",
+            "fibre": "8 g fibre"
+          },
+          "ingredients": [
+            "Chicken breast/thigh - 180 g raw",
+            "Cooked basmati rice - 3/4 cup",
+            "Cauliflower rice or mixed vegetables - 1.5 cups",
+            "Greek yogurt - 2 tbsp",
+            "Biryani masala - 1 tsp",
+            "Onion - 1/2",
+            "Tomato - 1",
+            "Oil - 1 tsp",
+            "Mint/cilantro, lemon"
+          ],
+          "steps": [
+            "Marinate chicken with yogurt, biryani masala, garlic/ginger if available, and lemon for 15 minutes.",
+            "Cook onion in 1 tsp oil until golden.",
+            "Add tomato and marinated chicken. Cook 10-12 minutes until chicken is done.",
+            "Add cauliflower rice/mixed vegetables and cook 4 minutes.",
+            "Fold in cooked basmati rice gently so it feels like biryani but with more vegetables.",
+            "Top with mint/cilantro and serve with cucumber raita if desired."
+          ],
+          "notes": "This satisfies biryani cravings with controlled rice and extra vegetables.",
+          "tags": ["chicken", "yogurt-cottage-cheese"]
+        },
+        {
+          "mealLabel": "Meal 3",
+          "title": "Lentil Soup + Grilled Chicken + Vegetables",
+          "portion": "1.5 cups soup + 120 g chicken + vegetables",
+          "approxNutrition": {
+            "calories": "Approx: 620 kcal",
+            "protein": "40 g protein",
+            "fibre": "15 g fibre"
+          },
+          "ingredients": [
+            "Red or brown lentils - 1/2 cup dry",
+            "Chicken breast - 140 g raw",
+            "Carrot/celery/onion/spinach - 2 cups",
+            "Garlic - 1 clove",
+            "Cumin, turmeric, black pepper",
+            "Oil - 1 tsp",
+            "Lemon juice"
+          ],
+          "steps": [
+            "Rinse lentils and add to pot with chopped vegetables, garlic, turmeric, cumin, and 3 cups water.",
+            "Simmer 20-25 minutes until lentils are soft.",
+            "Blend partially with a spoon or hand blender if you like thicker soup.",
+            "Season chicken with pepper, cumin, lemon, and a little salt.",
+            "Grill, air fry, or pan-cook chicken 5-7 minutes per side until cooked.",
+            "Serve chicken sliced over soup or beside it with extra vegetables."
+          ],
+          "notes": "Soup dinners are useful when appetite is high because volume is high.",
+          "tags": ["lentils-beans", "chicken"]
+        }
+      ]
+    },
+    {
+      "dayNumber": 7,
+      "dailyTarget": "1,750-1,900 kcal; 85-100 g protein; 30+ g fibre",
+      "meals": [
+        {
+          "mealLabel": "Meal 1",
+          "title": "Masala Scrambled Eggs + Roti",
+          "portion": "Egg scramble + 1 small roti",
+          "approxNutrition": {
+            "calories": "Approx: 520 kcal",
+            "protein": "32 g protein",
+            "fibre": "8 g fibre"
+          },
+          "ingredients": [
+            "Eggs - 2 whole + 2 egg whites",
+            "Whole wheat roti - 1 small",
+            "Onion/tomato/spinach - 1.5 cups",
+            "Cumin, chili, black pepper",
+            "Oil - 1 tsp",
+            "Cucumber - 1 cup"
+          ],
+          "steps": [
+            "Heat oil and cook onion for 2 minutes.",
+            "Add tomato, spinach, cumin, chili, and pepper. Cook until spinach wilts.",
+            "Beat eggs and egg whites, pour into pan, and stir gently until just set.",
+            "Warm roti and serve with cucumber.",
+            "Add lemon or cilantro for flavour."
+          ],
+          "notes": "A familiar breakfast that is high protein without needing paratha.",
+          "tags": ["eggs"]
+        },
+        {
+          "mealLabel": "Meal 2",
+          "title": "Rajma-Chicken Bowl",
+          "portion": "1 bowl",
+          "approxNutrition": {
+            "calories": "Approx: 660 kcal",
+            "protein": "45 g protein",
+            "fibre": "15 g fibre"
+          },
+          "ingredients": [
+            "Cooked kidney beans/rajma - 3/4 cup",
+            "Chicken breast - 130 g cooked or 160 g raw",
+            "Cooked rice - 1/2 cup",
+            "Onion - 1/2",
+            "Tomato - 1",
+            "Garlic/ginger - 1 tsp each",
+            "Cumin/coriander/garam masala - 1/2 tsp each",
+            "Oil - 1 tsp",
+            "Salad - 2 cups"
+          ],
+          "steps": [
+            "Cook chicken separately by boiling, grilling, or pan-cooking, then shred or cube it.",
+            "Heat oil, cook onion, garlic, ginger, tomato, and spices into a masala.",
+            "Add rajma and 1/2 cup water. Simmer 8-10 minutes.",
+            "Add cooked chicken and simmer 2-3 minutes more.",
+            "Serve over 1/2 cup rice with a large salad.",
+            "Add lemon and cilantro before eating."
+          ],
+          "notes": "Beans increase fibre and fullness; rinse canned beans to reduce sodium.",
+          "tags": ["lentils-beans", "chicken"]
+        },
+        {
+          "mealLabel": "Meal 3",
+          "title": "Light Chicken Haleem-Style Bowl",
+          "portion": "1.5 bowls",
+          "approxNutrition": {
+            "calories": "Approx: 650 kcal",
+            "protein": "35 g protein",
+            "fibre": "12 g fibre"
+          },
+          "ingredients": [
+            "Chicken breast/thigh - 130 g raw",
+            "Oats - 30 g",
+            "Masoor or moong dal - 1/3 cup dry",
+            "Onion - 1/2",
+            "Ginger/garlic - 1 tsp each",
+            "Haleem masala or garam masala+cumin+coriander",
+            "Oil - 1 tsp",
+            "Cilantro, lemon, green chili"
+          ],
+          "steps": [
+            "Rinse dal and add to a pot with oats, chicken, spices, ginger, garlic, and 3 cups water.",
+            "Simmer 25-30 minutes until dal is soft and chicken is cooked.",
+            "Remove chicken, shred it, and return it to the pot.",
+            "Stir vigorously or lightly blend to thicken the texture.",
+            "In a small pan, brown onion in 1 tsp oil and add on top.",
+            "Serve with lemon, cilantro, and chili. Avoid fried toppings during the cut."
+          ],
+          "notes": "This gives a haleem-like comfort meal with much less oil and no heavy wheat base.",
+          "tags": ["chicken", "lentils-beans"]
+        }
+      ]
+    }
+  ],
+  "optionalSnacks": [
+    "Greek yogurt 150-200 g with cinnamon: about 90-140 kcal, 15-20 g protein.",
+    "Boiled eggs: 1 whole egg + cucumber/tomato salad.",
+    "Apple or orange + 10 almonds.",
+    "Roasted chana 1/4 cup + tea without sugar.",
+    "Protein shake with water or milk after gym if dinner will be late.",
+    "Clear vegetable soup or dal broth when appetite is high at night."
+  ],
+  "substitutions": [
+    {
+      "insteadOf": "Chicken",
+      "use": "Turkey, fish, shrimp, tofu, eggs",
+      "portionGuide": "120-180 g raw animal protein or 200 g tofu"
+    },
+    {
+      "insteadOf": "Rice",
+      "use": "Roti, quinoa, oats, cauliflower rice",
+      "portionGuide": "1/2-3/4 cup cooked rice or 1 small roti"
+    },
+    {
+      "insteadOf": "Greek yogurt",
+      "use": "Cottage cheese, skyr, high-protein yogurt",
+      "portionGuide": "150-250 g"
+    },
+    {
+      "insteadOf": "Salmon",
+      "use": "Tilapia, cod, rui, shrimp",
+      "portionGuide": "150-180 g raw fish/shrimp"
+    },
+    {
+      "insteadOf": "Chickpeas/rajma",
+      "use": "Lentils, black beans, edamame",
+      "portionGuide": "1/2-3/4 cup cooked"
+    }
+  ],
+  "groceryList": [
+    "Proteins: chicken breast/thigh, ground chicken/turkey, eggs/egg whites, canned tuna, fish, shrimp, Greek yogurt, cottage cheese, protein powder if you use it.",
+    "Carbs: basmati/brown rice, oats, whole wheat roti/tortilla, quinoa optional.",
+    "Legumes: masoor dal, moong dal, chana dal, chickpeas, rajma/kidney beans.",
+    "Vegetables: spinach, cucumber, tomato, lettuce/cabbage, cauliflower, lau/bottle gourd, beans, carrots, bell peppers, onions, mushrooms.",
+    "Fruit: berries, apples, bananas, oranges.",
+    "Flavour: garlic, ginger, lemon, cilantro, mint, green chili, turmeric, cumin, coriander, garam masala, chili powder, biryani/tikka/haleem masala.",
+    "Fats: olive oil or mustard oil, almonds, chia/flax seeds, peanut butter."
+  ],
+  "mealPrepPlan": [
+    "Cook 3-4 cups rice for 3 days; portion into 1/2 or 3/4 cup containers.",
+    "Boil 6-8 eggs at once.",
+    "Marinate 1 kg chicken with garlic, ginger, lemon, yogurt, and spices; cook portions fresh or batch-cook half.",
+    "Cook a pot of dal and refrigerate for 3 days. Add fresh tempering only if needed.",
+    "Wash and chop cucumber, lettuce/cabbage, carrot, and tomato for quick salads.",
+    "Keep emergency high-protein options: tuna cans, Greek yogurt, frozen shrimp, frozen vegetables."
+  ],
+  "adjustmentRules": [
+    "If average weight is not dropping at least 0.4 kg/week: reduce rice by 1/4 cup per day or remove 100-150 kcal from snacks/oil.",
+    "If losing more than 1.0 kg/week and gym performance drops: add 150-200 kcal on training days, preferably rice, oats, or yogurt.",
+    "If night hunger is high: add more vegetables, soup, or dal; do not add fried snacks.",
+    "If constipation happens: increase water, vegetables, dal/beans gradually, and add chia/flax. Do not suddenly double fibre in one day."
+  ],
+  "references": [
+    "Canada Food Guide recommends a healthy pattern built around vegetables and fruits, whole grains, protein foods, and water as the drink of choice.",
+    "CDC notes that gradual, steady weight loss of about 1-2 lb per week is more likely to be maintained.",
+    "Mayo Clinic similarly suggests aiming for 0.5-1 kg per week and creating a 500-750 kcal/day energy deficit for many adults.",
+    "Higher-protein diets can support appetite control, satiety, and body composition during weight loss, especially when combined with resistance training."
+  ]
+}

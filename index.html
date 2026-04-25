@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cut Diet Planner</title>
+    <meta
+      name="description"
+      content="Personalized 7-day cutting diet planner for Saidul Islam based on the source PDF."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="app-topbar">
+        <div class="brand">
+          <div class="brand__mark" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div>
+            <h1>Cut Diet Planner</h1>
+            <p>7-Day High-Protein Meal Plan</p>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <a class="ghost-button" href="#weekly-overview">Weekly menu overview</a>
+          <section class="profile-card" aria-label="Profile">
+            <div>
+              <strong>Saidul Islam</strong>
+              <p>Cut Phase • Week 1</p>
+            </div>
+            <div class="profile-pill">SI</div>
+          </section>
+        </div>
+      </header>
+
+      <main class="dashboard" id="app" aria-live="polite">
+        <section class="planner-panel" id="daily-plan">
+          <div class="day-tabs" id="day-tabs" role="tablist" aria-label="Day navigation"></div>
+
+          <section class="summary-panel">
+            <div class="summary-panel__main">
+              <div class="summary-heading">
+                <div>
+                  <h2 id="selected-day-heading">Day 1 Summary</h2>
+                  <p id="selected-day-subtitle"></p>
+                </div>
+                <a class="inline-link" href="#meal-detail">View recipe details</a>
+              </div>
+
+              <div class="summary-grid" id="summary-grid"></div>
+            </div>
+
+            <aside class="summary-sidecard" id="source-metadata" aria-label="Source metadata"></aside>
+          </section>
+
+          <section class="planner-card">
+            <div class="section-heading">
+              <div>
+                <h3 id="meals-heading">Meals for Day 1</h3>
+                <p>Select a meal card to view the full recipe below.</p>
+              </div>
+
+              <div class="controls" aria-label="Meal browser controls">
+                <label class="control">
+                  <span>Search</span>
+                  <input id="search-input" type="search" placeholder="Search meal names, ingredients, notes..." />
+                </label>
+                <label class="control">
+                  <span>Protein</span>
+                  <select id="tag-filter">
+                    <option value="all">All proteins</option>
+                  </select>
+                </label>
+                <fieldset class="control control--toggle">
+                  <legend>View</legend>
+                  <label><input type="radio" name="view-mode" value="overview" checked /> Overview</label>
+                  <label><input type="radio" name="view-mode" value="detail" /> Detail</label>
+                </fieldset>
+              </div>
+            </div>
+
+            <div id="meal-results-meta" class="results-meta"></div>
+            <div id="day-content" class="meal-selection-grid"></div>
+          </section>
+
+          <section class="planner-card meal-detail-card" id="meal-detail">
+            <div class="section-heading">
+              <div>
+                <h3 id="meal-detail-title">Recipe details</h3>
+                <p id="meal-detail-subtitle"></p>
+              </div>
+              <button class="primary-button" id="detail-toggle" type="button">Hide details</button>
+            </div>
+
+            <div class="meal-detail-layout">
+              <div class="meal-detail-body" id="meal-detail-body"></div>
+              <aside class="meal-detail-side">
+                <div class="visual-card" id="meal-visual"></div>
+                <button class="primary-button primary-button--wide" id="mark-selected" type="button">
+                  Selected meal
+                </button>
+              </aside>
+            </div>
+          </section>
+        </section>
+
+        <aside class="sidebar">
+          <section class="side-panel" id="overview">
+            <div class="section-heading section-heading--compact">
+              <div>
+                <h3>Important note</h3>
+                <p>Source wording from the PDF.</p>
+              </div>
+            </div>
+            <div id="important-note"></div>
+            <div id="how-to-use"></div>
+            <div id="plate-rule"></div>
+          </section>
+
+          <section class="side-panel" id="meal-prep"></section>
+          <section class="side-panel" id="grocery-list"></section>
+          <section class="side-panel" id="optional-snacks"></section>
+        </aside>
+
+        <section class="wide-panel" id="weekly-overview">
+          <div class="section-heading">
+            <div>
+              <h3>Weekly menu overview</h3>
+              <p>All seven days from the source plan.</p>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Day</th>
+                  <th>Meal 1</th>
+                  <th>Meal 2</th>
+                  <th>Meal 3</th>
+                  <th>Daily target</th>
+                </tr>
+              </thead>
+              <tbody id="weekly-overview-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="wide-panel" id="supporting-guidance">
+          <div class="support-grid">
+            <section class="support-card" id="substitutions"></section>
+            <section class="support-card" id="adjustment-rules"></section>
+            <section class="support-card support-card--full" id="references"></section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
