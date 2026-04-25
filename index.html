@@ -8,6 +8,12 @@
       name="description"
       content="Personalized 7-day cutting diet planner for Saidul Islam based on the source PDF."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Merriweather:wght@700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -26,6 +32,7 @@
         </div>
 
         <div class="topbar-actions">
+          <div class="status-chip">Toronto • Cut Plan • Week 1</div>
           <a class="ghost-button" href="#weekly-overview">Weekly menu overview</a>
           <section class="profile-card" aria-label="Profile">
             <div>
@@ -45,6 +52,7 @@
             <div class="summary-panel__main">
               <div class="summary-heading">
                 <div>
+                  <p class="section-kicker">Today&apos;s plan</p>
                   <h2 id="selected-day-heading">Day 1 Summary</h2>
                   <p id="selected-day-subtitle"></p>
                 </div>
@@ -53,8 +61,6 @@
 
               <div class="summary-grid" id="summary-grid"></div>
             </div>
-
-            <aside class="summary-sidecard" id="source-metadata" aria-label="Source metadata"></aside>
           </section>
 
           <section class="planner-card">
@@ -77,8 +83,16 @@
                 </label>
                 <fieldset class="control control--toggle">
                   <legend>View</legend>
-                  <label><input type="radio" name="view-mode" value="overview" checked /> Overview</label>
-                  <label><input type="radio" name="view-mode" value="detail" /> Detail</label>
+                  <div class="toggle-group" role="radiogroup" aria-label="View mode">
+                    <label class="toggle-option">
+                      <input type="radio" name="view-mode" value="overview" checked />
+                      <span>Overview</span>
+                    </label>
+                    <label class="toggle-option">
+                      <input type="radio" name="view-mode" value="detail" />
+                      <span>Detail</span>
+                    </label>
+                  </div>
                 </fieldset>
               </div>
             </div>
@@ -109,21 +123,15 @@
         </section>
 
         <aside class="sidebar">
-          <section class="side-panel" id="overview">
-            <div class="section-heading section-heading--compact">
-              <div>
-                <h3>Important note</h3>
-                <p>Source wording from the PDF.</p>
-              </div>
-            </div>
-            <div id="important-note"></div>
-            <div id="how-to-use"></div>
-            <div id="plate-rule"></div>
-          </section>
-
-          <section class="side-panel" id="meal-prep"></section>
-          <section class="side-panel" id="grocery-list"></section>
-          <section class="side-panel" id="optional-snacks"></section>
+          <div class="sidebar-group">
+            <section class="side-panel side-panel--soft" id="how-to-use"></section>
+            <section class="side-panel side-panel--soft" id="plate-rule"></section>
+          </div>
+          <div class="sidebar-group">
+            <section class="side-panel" id="meal-prep"></section>
+            <section class="side-panel" id="grocery-list"></section>
+          </div>
+          <section class="side-panel side-panel--accent" id="optional-snacks"></section>
         </aside>
 
         <section class="wide-panel" id="weekly-overview">
@@ -133,27 +141,13 @@
               <p>All seven days from the source plan.</p>
             </div>
           </div>
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>Day</th>
-                  <th>Meal 1</th>
-                  <th>Meal 2</th>
-                  <th>Meal 3</th>
-                  <th>Daily target</th>
-                </tr>
-              </thead>
-              <tbody id="weekly-overview-body"></tbody>
-            </table>
-          </div>
+          <div class="weekly-strip" id="weekly-overview-body"></div>
         </section>
 
         <section class="wide-panel" id="supporting-guidance">
           <div class="support-grid">
             <section class="support-card" id="substitutions"></section>
             <section class="support-card" id="adjustment-rules"></section>
-            <section class="support-card support-card--full" id="references"></section>
           </div>
         </section>
       </main>

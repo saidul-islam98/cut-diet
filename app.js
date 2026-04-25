@@ -12,12 +12,10 @@ const state = {
 const STORAGE_KEYS = {
   groceries: "diet-plan-groceries-v1",
   mealPrep: "diet-plan-meal-prep-v1",
+  shoppingPlanner: "diet-plan-shopping-planner-v1",
 };
 
 const elements = {
-  heroLede: document.getElementById("hero-lede"),
-  sourceMetadata: document.getElementById("source-metadata"),
-  importantNote: document.getElementById("important-note"),
   howToUse: document.getElementById("how-to-use"),
   plateRule: document.getElementById("plate-rule"),
   weeklyOverviewBody: document.getElementById("weekly-overview-body"),
@@ -30,6 +28,7 @@ const elements = {
   dayContent: document.getElementById("day-content"),
   mealDetailTitle: document.getElementById("meal-detail-title"),
   mealDetailSubtitle: document.getElementById("meal-detail-subtitle"),
+  mealDetailLayout: document.querySelector(".meal-detail-layout"),
   mealDetailBody: document.getElementById("meal-detail-body"),
   mealVisual: document.getElementById("meal-visual"),
   detailToggle: document.getElementById("detail-toggle"),
@@ -41,7 +40,6 @@ const elements = {
   groceryList: document.getElementById("grocery-list"),
   mealPrep: document.getElementById("meal-prep"),
   adjustmentRules: document.getElementById("adjustment-rules"),
-  references: document.getElementById("references"),
 };
 
 document.addEventListener("DOMContentLoaded", init);
@@ -109,39 +107,38 @@ function setupControls() {
 }
 
 function populateStaticSections() {
-  const { meta, importantNote, howToUse, plateRule, weeklyOverview } = state.data;
+  const { howToUse, plateRule, weeklyOverview } = state.data;
 
-  elements.sourceMetadata.innerHTML = `
-    <h3>Source</h3>
-    <p>${escapeHtml(meta.subtitle)}</p>
-    <div class="source-chip">File: ${escapeHtml(meta.sourceFile)}</div>
-    <div class="source-chip">Created: ${escapeHtml(meta.creationDate)}</div>
-  `;
-
-  elements.importantNote.innerHTML = renderBulletSection("Important note", importantNote);
-  elements.howToUse.innerHTML = renderBulletSection("How to use this plan", howToUse);
-  elements.plateRule.innerHTML = renderBulletSection("Simple plate rule for Bangladeshi meals", plateRule);
+  elements.howToUse.innerHTML = renderBulletSection("How to use this plan", howToUse, "spark");
+  elements.plateRule.innerHTML = renderBulletSection("Plate Rule", plateRule, "plate");
 
   elements.weeklyOverviewBody.innerHTML = weeklyOverview
     .map(
       (row) => `
-        <tr>
-          <td><strong>${escapeHtml(WEEKDAY_NAMES[row.dayNumber - 1])}</strong><br />Day ${row.dayNumber}</td>
-          <td>${escapeHtml(row.meal1)}</td>
-          <td>${escapeHtml(row.meal2)}</td>
-          <td>${escapeHtml(row.meal3)}</td>
-          <td>${escapeHtml(row.dailyTarget)}</td>
-        </tr>
+        <article class="week-card">
+          <div class="week-card__top">
+            <div class="week-card__icon" aria-hidden="true">${renderIcon("calendar")}</div>
+            <div>
+              <h4>${escapeHtml(WEEKDAY_NAMES[row.dayNumber - 1])}</h4>
+              <p>Day ${row.dayNumber}</p>
+            </div>
+          </div>
+          <ul class="week-card__meals">
+            <li>${escapeHtml(row.meal1)}</li>
+            <li>${escapeHtml(row.meal2)}</li>
+            <li>${escapeHtml(row.meal3)}</li>
+          </ul>
+          <div class="week-card__target">${escapeHtml(row.dailyTarget)}</div>
+        </article>
       `,
     )
     .join("");
 
-  elements.optionalSnacks.innerHTML = renderBulletSection("Optional snacks if hungry", state.data.optionalSnacks);
+  elements.optionalSnacks.innerHTML = renderBulletSection("Optional snacks if hungry", state.data.optionalSnacks, "snack");
   elements.adjustmentRules.innerHTML = renderBulletSection("Adjustment rules after 2 weeks", state.data.adjustmentRules);
-  elements.references.innerHTML = renderBulletSection("References and rationale", state.data.references);
   renderSubstitutions();
-  renderChecklistSection(elements.groceryList, "Grocery list for 7 days", state.data.groceryList, STORAGE_KEYS.groceries);
-  renderChecklistSection(elements.mealPrep, "Meal prep plan", state.data.mealPrepPlan, STORAGE_KEYS.mealPrep);
+  renderShoppingPlanner(elements.groceryList, state.data.groceryList);
+  renderChecklistSection(elements.mealPrep, "Meal prep plan", state.data.mealPrepPlan, STORAGE_KEYS.mealPrep, "prep");
 }
 
 function render() {
@@ -162,6 +159,7 @@ function renderDayTabs() {
           aria-selected="${isActive}"
           data-day="${day.dayNumber}"
         >
+          <span class="day-tab__icon" aria-hidden="true">${renderIcon("calendar")}</span>
           <span class="day-tab__weekday">${escapeHtml(WEEKDAY_NAMES[day.dayNumber - 1])}</span>
           <span class="day-tab__day">Day ${day.dayNumber}</span>
         </button>
@@ -213,7 +211,7 @@ function renderDaySummary() {
       type: "meals",
       label: "Meals",
       value: `${day.meals.length}`,
-      meta: "Meals in the plan",
+      meta: "Planned for today",
       fill: 100,
     },
   ];
@@ -222,9 +220,11 @@ function renderDaySummary() {
     .map(
       (metric) => `
         <article class="metric-card metric-card--${metric.type}">
+          <div class="metric-card__icon" aria-hidden="true">${renderIcon(metric.type)}</div>
           <div class="metric-card__label">${escapeHtml(metric.label)}</div>
           <div class="metric-card__value">${escapeHtml(metric.value)}</div>
           <div class="metric-card__meta">${escapeHtml(metric.meta)}</div>
+          <div class="metric-card__status">${metric.type === "meals" ? "Ready" : "On track"}</div>
           <div class="metric-card__bar"><div class="metric-card__fill" style="width:${metric.fill}%"></div></div>
         </article>
       `,
@@ -238,6 +238,7 @@ function renderMeals() {
   if (state.selectedMealIndex >= matches.length) state.selectedMealIndex = 0;
 
   elements.resultsMeta.textContent = `${matches.length} of ${day.meals.length} meals shown`;
+  elements.dayContent.classList.toggle("has-selection", matches.length > 1);
 
   if (!matches.length) {
     elements.dayContent.innerHTML = `<div class="empty-state">No meals match the current search and protein filter for ${escapeHtml(
@@ -262,7 +263,15 @@ function renderMeals() {
             </div>
             <div class="tag">${isSelected ? "Selected" : "Open"}</div>
           </div>
-          <div class="meal-card__visual" aria-hidden="true"></div>
+          <div class="meal-card__visual" aria-hidden="true">
+            <img
+              src="${escapeHtml(getMealImagePath(day.dayNumber, index + 1))}"
+              alt=""
+              loading="lazy"
+              onerror="this.style.display='none';this.parentElement.classList.add('is-fallback')"
+            />
+            <div class="meal-card__fallback-icon" aria-hidden="true">${renderIcon("meal")}</div>
+          </div>
           <ul class="meal-card__quicklist">
             ${meal.ingredients.slice(0, 3).map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
           </ul>
@@ -300,7 +309,10 @@ function renderSelectedMealDetail(meal, day) {
   elements.markSelected.textContent = `${meal.mealLabel} selected`;
 
   const showDetails = state.viewMode === "detail";
+  elements.mealDetailLayout.classList.toggle("is-compact", !showDetails);
   elements.detailToggle.textContent = showDetails ? "Hide details" : "Show details";
+  pulseElement(elements.mealDetailBody, "is-refreshing");
+  pulseElement(elements.mealVisual, "is-refreshing");
 
   elements.mealDetailBody.innerHTML = `
     <section class="detail-block">
@@ -330,16 +342,28 @@ function renderSelectedMealDetail(meal, day) {
 
     <section class="detail-block" data-detail-block ${showDetails ? "" : "hidden"}>
       <h3>Notes</h3>
-      <p>${escapeHtml(meal.notes)}</p>
+      <div class="notes-callout">
+        <div class="notes-callout__icon" aria-hidden="true">${renderIcon("spark")}</div>
+        <p>${escapeHtml(meal.notes)}</p>
+      </div>
     </section>
   `;
 
   elements.mealVisual.innerHTML = `
-    <div class="visual-card__label">
-      <span class="visual-card__badge">${escapeHtml(meal.mealLabel)}</span>
-      <h3>${escapeHtml(meal.title)}</h3>
-      <p>${escapeHtml(meal.portion)}</p>
-      <p>${escapeHtml(day.dailyTarget)}</p>
+    <div class="visual-card__content">
+      <img
+        src="${escapeHtml(getMealImagePath(day.dayNumber, state.selectedMealIndex + 1))}"
+        alt="${escapeHtml(meal.title)}"
+        loading="lazy"
+        onerror="this.style.display='none';this.parentElement.classList.add('is-fallback')"
+      />
+      <div class="visual-card__fallback-icon" aria-hidden="true">${renderIcon("meal")}</div>
+      <div class="visual-card__label">
+        <span class="visual-card__badge">${escapeHtml(meal.mealLabel)}</span>
+        <h3>${escapeHtml(meal.title)}</h3>
+        <p>${escapeHtml(meal.portion)}</p>
+        <p>${escapeHtml(day.dailyTarget)}</p>
+      </div>
     </div>
   `;
 }
@@ -379,14 +403,17 @@ function renderSubstitutions() {
   `;
 }
 
-function renderChecklistSection(container, title, items, storageKey) {
+function renderChecklistSection(container, title, items, storageKey, iconName) {
   const saved = new Set(loadChecklistState(storageKey));
   const checklistId = storageKey.replace(/[^a-z0-9]/gi, "-");
 
   container.innerHTML = `
     <div class="section-heading section-heading--compact">
       <div>
-        <h3>${escapeHtml(title)}</h3>
+        <div class="section-title-icon">
+          <span class="section-title-icon__badge" aria-hidden="true">${renderIcon(iconName)}</span>
+          <h3>${escapeHtml(title)}</h3>
+        </div>
         <p>Saved in this browser.</p>
       </div>
     </div>
@@ -415,11 +442,125 @@ function renderChecklistSection(container, title, items, storageKey) {
   });
 }
 
-function renderBulletSection(title, items) {
+function renderShoppingPlanner(container, groceryItems) {
+  const groups = groceryItems.map((entry) => {
+    const [category, itemsText] = entry.split(":");
+    return {
+      category: category.trim(),
+      items: itemsText
+        .split(",")
+        .map((item) => item.trim().replace(/\.$/, ""))
+        .filter(Boolean),
+    };
+  });
+
+  const trips = [
+    { value: "all", label: "All" },
+    { value: "trip-1", label: "Trip 1" },
+    { value: "trip-2", label: "Trip 2" },
+    { value: "trip-3", label: "Trip 3" },
+  ];
+
+  container.innerHTML = `
+    <div class="section-heading section-heading--compact">
+      <div>
+        <div class="section-title-icon">
+          <span class="section-title-icon__badge" aria-hidden="true">${renderIcon("grocery")}</span>
+          <h3>Grocery list</h3>
+        </div>
+        <p>Grouped by category and saved by shopping trip.</p>
+      </div>
+    </div>
+    <div class="shopping-toolbar">
+      <span class="shopping-toolbar__label">Trip</span>
+      <div class="shopping-trip-tabs">
+        ${trips
+          .map(
+            (trip, index) => `
+              <label class="shopping-trip-option">
+                <input type="radio" name="shopping-trip" value="${trip.value}" ${index === 0 ? "checked" : ""} />
+                <span>${trip.label}</span>
+              </label>
+            `,
+          )
+          .join("")}
+      </div>
+    </div>
+    <div class="shopping-groups">
+      ${groups
+        .map(
+          (group, groupIndex) => `
+            <section class="shopping-group" data-category="${escapeHtml(group.category)}">
+              <div class="shopping-group__heading">
+                <h4>${escapeHtml(group.category)}</h4>
+                <span>${group.items.length} items</span>
+              </div>
+              <ul class="shopping-list">
+                ${group.items
+                  .map((item, itemIndex) => {
+                    const itemKey = `${groupIndex}-${itemIndex}`;
+                    const id = `shopping-${groupIndex}-${itemIndex}`;
+                    return `
+                      <li>
+                        <input id="${id}" type="checkbox" data-item-key="${itemKey}" />
+                        <label for="${id}">${escapeHtml(item)}</label>
+                      </li>
+                    `;
+                  })
+                  .join("")}
+              </ul>
+            </section>
+          `,
+        )
+        .join("")}
+    </div>
+  `;
+
+  const tripInputs = [...container.querySelectorAll('input[name="shopping-trip"]')];
+  const itemInputs = [...container.querySelectorAll('.shopping-list input[type="checkbox"]')];
+
+  const applyTripState = (trip) => {
+    const saved = loadShoppingPlannerState();
+    itemInputs.forEach((input) => {
+      const key = input.dataset.itemKey;
+      input.disabled = trip === "all";
+      if (trip === "all") {
+        input.checked = Object.values(saved).some((tripMap) => tripMap?.[key]);
+      } else {
+        input.checked = Boolean(saved[trip]?.[key]);
+      }
+    });
+  };
+
+  tripInputs.forEach((input) => {
+    input.addEventListener("change", () => {
+      if (input.checked) applyTripState(input.value);
+    });
+  });
+
+  itemInputs.forEach((input) => {
+    input.addEventListener("change", () => {
+      const selectedTrip = tripInputs.find((trip) => trip.checked)?.value ?? "all";
+      if (selectedTrip === "all") return;
+
+      const saved = loadShoppingPlannerState();
+      saved[selectedTrip] ??= {};
+      saved[selectedTrip][input.dataset.itemKey] = input.checked;
+      localStorage.setItem(STORAGE_KEYS.shoppingPlanner, JSON.stringify(saved));
+    });
+  });
+
+  applyTripState("all");
+}
+
+function renderBulletSection(title, items, iconName) {
   return `
     <div class="section-heading section-heading--compact">
       <div>
-        <h3>${escapeHtml(title)}</h3>
+        <div class="section-title-icon">
+          <span class="section-title-icon__badge" aria-hidden="true">${renderIcon(iconName)}</span>
+          <h3>${escapeHtml(title)}</h3>
+        </div>
       </div>
     </div>
     <ul class="bullet-list">
@@ -471,12 +612,60 @@ function extractRange(text, regex) {
   return text.match(regex)?.[1] ?? text;
 }
 
+function getMealImagePath(dayNumber, mealNumber) {
+  return `assets/meals/day${dayNumber}-meal${mealNumber}.png`;
+}
+
+function pulseElement(element, className) {
+  element.classList.remove(className);
+  void element.offsetWidth;
+  element.classList.add(className);
+  window.setTimeout(() => element.classList.remove(className), 380);
+}
+
+function renderIcon(name) {
+  const icons = {
+    calendar:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="15" rx="2.5"></rect><path d="M8 3.8v3.4M16 3.8v3.4M3.5 9.5h17"></path></svg>',
+    calories:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c2.5 2.7 5 5.4 5 9a5 5 0 1 1-10 0c0-1.9.8-3.8 2.3-5.8"></path><path d="M12 10.2c1.3 1.2 2.3 2.4 2.3 3.9A2.3 2.3 0 0 1 12 16.4a2.3 2.3 0 0 1-2.3-2.3c0-1.1.6-2.1 1.6-3"></path></svg>',
+    protein:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7.5c0-2 1.7-3.5 4-3.5s4 1.5 4 3.5c0 1.2-.6 2.3-1.6 3.1l-2.4 1.9-2.4-1.9A3.9 3.9 0 0 1 8 7.5Z"></path><path d="M9 13.4 12 11l3 2.4V17a3 3 0 0 1-6 0v-3.6Z"></path></svg>',
+    fibre:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18.5 5.5c-6.3.2-10.6 4.2-12 11.5"></path><path d="M9 18.5c6-.3 9.5-4.1 9.5-10.5-4.7.1-8.4 2.4-10.8 6.4"></path><path d="M7.5 13.5c1.1.5 2.4.7 3.7.6"></path></svg>',
+    meals:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16"></path><path d="M7 7h10"></path><path d="M6.5 15.5h11A2.5 2.5 0 0 1 20 18v0a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 18v0a2.5 2.5 0 0 1 2.5-2.5Z"></path></svg>',
+    meal:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16"></path><path d="M7 6.5h10"></path><path d="M6.5 12.5 5 19.5h14l-1.5-7"></path></svg>',
+    spark:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.7 4.3L18 9l-4.3 1.7L12 15l-1.7-4.3L6 9l4.3-1.7Z"></path><path d="M18.5 15.5 19.4 18l2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9Z"></path></svg>',
+    plate:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7.5"></circle><circle cx="12" cy="12" r="3.2"></circle></svg>',
+    prep:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v7"></path><path d="M12 4v7"></path><path d="M8 8h4"></path><path d="M6 13h10a2 2 0 0 1 2 2v5"></path><path d="M18 14v7"></path></svg>',
+    grocery:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="19" r="1.6"></circle><circle cx="17" cy="19" r="1.6"></circle><path d="M4 5h2l1.8 8.2a1 1 0 0 0 1 .8h8.8a1 1 0 0 0 1-.8L20 8H7.2"></path></svg>',
+    snack:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5c0 2-1 3-2.5 4.3A5 5 0 0 0 4 13a5 5 0 0 0 10 0c0-1.5-.5-2.7-1.5-3.9"></path><path d="M14 7c2.7 1.3 6 3.6 6 7.2A4.8 4.8 0 0 1 15.2 19"></path></svg>',
+  };
+  return icons[name] ?? icons.meal;
+}
+
 function loadChecklistState(storageKey) {
   try {
     const raw = localStorage.getItem(storageKey);
     return raw ? JSON.parse(raw) : [];
   } catch {
     return [];
+  }
+}
+
+function loadShoppingPlannerState() {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEYS.shoppingPlanner);
+    return raw ? JSON.parse(raw) : {};
+  } catch {
+    return {};
   }
 }
 
